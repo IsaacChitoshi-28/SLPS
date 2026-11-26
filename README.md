@@ -1,0 +1,2 @@
+# SLPS
+hospital management project
